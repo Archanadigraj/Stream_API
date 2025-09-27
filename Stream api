@@ -1,0 +1,33 @@
+package StreamApi;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
+public class StudentRunner {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		List<Strudent> stu=Arrays.asList(
+			 new Strudent("Archana", 23, 42.54),
+			 new Strudent("Charmi", 24, 52.54),
+			 new Strudent("Sannu", 25, 62.54),
+			 new Strudent("Prajwal", 33, 48.54)
+			 );
+		System.out.println("printing all data");
+			stu.forEach(System.out::println);
+			System.out.println("weight is greater than 50");
+		 stu.stream()
+		 .filter(e->e.getWeight()>50.9)
+		 .forEach(System.out::println);
+		 System.out.println("age is greatet than 30");
+ stu.stream()
+ .filter(e->e.getAge()>=30)
+ .forEach(System.out::println);
+  
+ 
+ 
+ 
+	}
+
+}
