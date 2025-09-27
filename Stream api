@@ -1,5 +1,51 @@
 package StreamApi;
 
+public class Strudent {
+	private String name;
+	private Integer age;
+	 private double weight;
+	public Strudent(String name, Integer age, Double weight) {
+		super();
+		this.name = name;
+		this.age = age;
+		this.weight = weight;
+	}
+	
+	public String getName() {
+		return name;
+	}
+
+	public Integer getAge() {
+		return age;
+	}
+
+	public double getWeight() {
+		return weight;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public void setAge(Integer age) {
+		this.age = age;
+	}
+
+	public void setWeight(double weight) {
+		this.weight = weight;
+	}
+
+	@Override
+
+	public String toString() {
+		return "Strudent [name=" + name + ", age=" + age + ", weight=" + weight + "]";
+	}
+	
+
+}
+---------------------------------------------------------------------------------------------------
+package StreamApi;
+
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
