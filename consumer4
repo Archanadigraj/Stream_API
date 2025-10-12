@@ -1,0 +1,12 @@
+package streams.functionalinterfaces;
+import java.util.function.Consumer;
+
+public class consumer4 {
+    public static void main(String[] args) {
+        Consumer<String> logInfo = msg -> System.out.println("INFO: " + msg);
+        Consumer<String> logError = msg -> System.err.println("ERROR: " + msg);
+
+        logInfo.accept("Application started");
+        logError.accept("File not found");
+    }
+}
