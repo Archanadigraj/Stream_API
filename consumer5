@@ -1,0 +1,11 @@
+package streams.functionalinterfaces;
+import java.util.function.BiConsumer;
+
+public class consumer5 {
+    public static void main(String[] args) {
+        BiConsumer<String, Integer> display = 
+            (name, age) -> System.out.println(name + " is " + age + " years old.");
+
+        display.accept("Archana", 22);
+    }
+}
